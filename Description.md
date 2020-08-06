@@ -1,4 +1,4 @@
-Hello, This is a flutter music app. Where we can run audio through the assets and from the network as well. I used two package fluttertoast and audioplayers. 
+Hello, This is a flutter music app. Through this app you can play audio through the assets and from the network as well. I used two package fluttertoast and audioplayers. 
 
 Fluttertoast is to generate the toast on clicking the buttons and audioplayers to run our audio file. 
 
